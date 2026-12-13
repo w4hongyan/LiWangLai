@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>随礼记账与人情礼簿 Excel 模板免费下载｜礼往来</title>
+  <meta name="description" content="免费下载随礼记账 Excel 模板，用于婚礼礼金登记、满月酒与日常收送礼。礼往来支持在 iPhone、iPad 按姓名查往来、设置回礼提醒和免费核对 Excel。">
+  <meta name="apple-itunes-app" content="app-id=6790432275">
+  <link rel="canonical" href="https://w4hongyan.github.io/LiWangLai/">
+  <meta property="og:title" content="礼往来 · 上次他家办事，我随了多少？">
+  <meta property="og:description" content="免费拿一份 Excel 礼簿，也可以在 iPhone 和 iPad 上按人查旧账。">
+  <meta property="og:image" content="https://w4hongyan.github.io/LiWangLai/plum.png">
+  <meta name="theme-color" content="#faf6ed">
+  <style>
+    :root { --paper:#faf6ed; --ink:#30261f; --muted:#68584c; --red:#942b20; --line:#dacbb3;
+      --song:"Songti SC","STSong","Noto Serif CJK SC",serif; }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.8 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif }
+    a { color:var(--red); text-underline-offset:5px }
+    a:hover { color:#64190f }
+    :focus-visible { outline:3px solid #925405; outline-offset:5px }
+    .wrap { width:min(1080px,90%); margin:auto }
+    nav,footer,.brand,.actions,.sample-head,.summary { display:flex; align-items:center; gap:20px; flex-wrap:wrap }
+    nav,footer { padding:20px 0; font-size:14px }
+    nav { border-bottom:1px solid var(--line) }
+    .brand { margin-right:auto; gap:10px; font:700 24px var(--song); letter-spacing:.08em }
+    .seal { display:grid; place-items:center; background:var(--red); color:#fff5d9; width:38px; height:40px;
+      border-radius:8px 5px 9px 6px; box-shadow:inset 0 0 0 2px var(--red),inset 0 0 0 3px #f5dec2; transform:rotate(-4deg) }
+    nav a,footer a { text-decoration:none; color:var(--muted) }
+    nav a:hover,footer a:hover { text-decoration:underline }
+    .hero { display:grid; grid-template-columns:1fr 1fr; gap:7%; align-items:center; padding:clamp(46px,7vw,96px) 0 }
+    h1,h2,h3,p { margin:0 }
+    h1,h2,h3 { font-family:var(--song); text-wrap:balance }
+    h1 { font-size:clamp(38px,5vw,64px); line-height:1.32; letter-spacing:.02em; margin:15px 0 22px }
+    h1 em { color:var(--red); font-style:normal }
+    h2 { font-size:clamp(27px,3.2vw,38px); line-height:1.4; margin:5px 0 14px }
+    h3 { font-size:21px; margin-bottom:6px }
+    .kicker { font-size:14px; letter-spacing:.08em; color:var(--red); font-weight:600 }
+    .lead { font-size:18px; color:var(--muted); max-width:26em }
+    .actions { margin:26px 0 14px; gap:14px }
+    .cta { min-height:48px; display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:9px;
+      border:1px solid var(--red); color:var(--red); text-decoration:none; font-weight:600; font-size:15px }
+    .primary,.cta:hover { color:white; background:var(--red) }
+    .primary:hover { background:#721f17; color:white }
+    .fine { color:var(--muted); font-size:14px }
+    .book { margin:0; background:#fffcf6; border:1px solid #cdb899; border-radius:5px 13px 13px 5px;
+      box-shadow:0 4px 0 -1px #f7eedb,0 5px 0 -1px #cdb899,0 9px 0 -1px #fffbf3,0 10px 0 -1px #cdb899,0 18px 32px #47352116;
+      padding:22px 26px 20px 38px; position:relative; isolation:isolate; overflow:hidden }
+    .book:before { content:""; position:absolute; inset:0 auto 0 0; width:14px; background:repeating-linear-gradient(to bottom,#8b2820 0 30px,#e5c08f 30px 32px,#8b2820 32px 54px); border-right:2px solid #ce9f6a }
+    .book img { position:absolute; top:-8px; right:0; width:66%; z-index:-1; mix-blend-mode:multiply; mask-image:linear-gradient(to right,transparent,#000 36%); opacity:.87 }
+    .sample-head { align-items:start; flex-direction:column; gap:2px; margin:5px 0 18px }
+    .sample-head strong { font:700 26px/1.6 var(--song) }
+    .sample-head small { font-size:13px; color:var(--muted) }
+    .choices { display:flex; gap:8px; margin-bottom:12px }
+    button { background:#fffdf8; font:inherit; color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:6px 10px; min-height:44px; cursor:pointer; flex:1 }
+    button[aria-pressed="true"] { color:var(--red); background:#f7e8d8; border-color:#b87d60; font-weight:600 }
+    button:hover { border-color:var(--red) }
+    table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:15px; background:#fffcf6 }
+    td,th { text-align:left; padding:10px 2px; border-bottom:1px solid var(--line) }
+    th { color:var(--muted); font-weight:500; font-size:13px; border-top:1px solid var(--line) }
+    td:last-child,th:last-child { text-align:right }
+    .summary { margin-top:18px; gap:12px; font:600 17px/1.6 var(--song); color:var(--red) }
+    section:not(.hero) { border-top:1px solid var(--line); padding:52px 0 }
+    .split { display:grid; grid-template-columns:2fr 3fr; gap:8% }
+    .steps { list-style:none; padding:0; margin:0; counter-reset:step }
+    .steps li { position:relative; padding-left:46px; counter-increment:step }
+    .steps li:not(:last-child) { padding-bottom:24px }
+    .steps li:before { content:counter(step,decimal-leading-zero); position:absolute; left:0; top:3px; color:var(--red); font:600 20px/1.6 var(--song) }
+    .steps p,details p { color:var(--muted) }
+    details { padding:12px 0; border-bottom:1px solid var(--line) }
+    details:first-child { padding-top:0 }
+    summary { font-weight:600; cursor:pointer }
+    details p { margin:8px 0 0 }
+    footer { border-top:1px solid var(--line); padding-bottom:36px }
+    footer span { margin-right:auto; color:var(--muted) }
+    @media(max-width:850px) {
+      .wrap { width:min(580px,90%) }
+      .hero,.split { grid-template-columns:1fr; gap:34px }
+      .hero { padding:36px 0 50px }
+      h1 { font-size:clamp(34px,9.5vw,54px); margin:10px 0 14px }
+      .lead { font-size:16px }
+      .actions { gap:10px; margin:20px 0 12px }
+      .cta { padding:9px 12px; font-size:14px }
+      nav,footer { gap:14px; padding:15px 0; font-size:13px }
+      .book { padding:17px 16px 17px 28px }
+      .book img { width:60% }
+      .book:before { width:9px }
+      table,button { font-size:14px }
+      .summary { font-size:16px }
+      section:not(.hero) { padding:34px 0 }
+    }
+    @media(max-width:370px) { .actions a { width:100% } nav a:first-of-type { display:none } table { font-size:13px } button { padding:5px } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav aria-label="主导航">
+      <span class="brand"><span class="seal" aria-hidden="true">礼</span>礼往来</span>
+      <a href="#template">模板用法</a><a href="support.html">使用帮助</a>
+    </nav>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="kicker">iPhone 与 iPad 上的人情礼簿</p>
+          <h1>上次他家办事，<br><em>我随了多少？</em></h1>
+          <p class="lead">搜一个名字，收过的礼、送过的份子钱，都能按日期翻出来。要回礼时，提前给自己留个提醒。</p>
+          <div class="actions">
+            <a class="cta primary" href="https://apps.apple.com/cn/app/id6790432275">在 App Store 下载</a>
+            <a class="cta" href="gift-ledger.xlsx" download="礼往来-Excel导入模板.xlsx">免费领 Excel 礼簿 ↓</a>
+          </div>
+          <p class="fine">基础记账、查账、提醒免费。无广告，无需注册。</p>
+        </div>
+        <figure class="book">
+          <img src="plum.png" alt="">
+          <figcaption class="sample-head"><strong>往来记录</strong><small>示例礼簿 · 点姓名查旧账</small></figcaption>
+          <div class="choices" role="group" aria-label="选择示例亲友">
+            <button type="button" aria-pressed="true">陈姨</button>
+            <button type="button" aria-pressed="false">周叔</button>
+            <button type="button" aria-pressed="false">小林</button>
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <table aria-label="示例往来记录">
+              <thead><tr><th>日期</th><th>事由</th><th>方向</th><th>金额</th></tr></thead>
+              <tbody>
+                <tr><td>2026.10.02</td><td>婚礼</td><td>送礼</td><td>¥800</td></tr>
+                <tr><td>2025.05.18</td><td>乔迁</td><td>收礼</td><td>¥600</td></tr>
+              </tbody>
+            </table>
+            <p class="summary">上次给陈姨随了 ¥800</p>
+          </div>
+        </figure>
+      </section>
+      <section class="split" id="template">
+        <div>
+          <p class="kicker">婚礼礼金登记 · 日常收送礼</p>
+          <h2>随礼记账 Excel 模板</h2>
+          <p>空白表、填写示例、填写说明都在一个文件里。也可以只用表格，不装 App。</p>
+          <div class="actions"><a class="cta primary" href="gift-ledger.xlsx" download="礼往来-Excel导入模板.xlsx">免费下载模板 .xlsx ↓</a></div>
+          <p class="fine">直接下载，无需上传你的旧礼单。</p>
+        </div>
+        <ol class="steps">
+          <li><h3>在第一张表，一行记一笔</h3><p>打开「往来记录」，从第 2 行开始，填姓名、类型、金额和日期。类型选「收礼」或「送礼」。</p></li>
+          <li><h3>金额填数字，日期用公历</h3><p>例如：陈姨、送礼、800、2026-10-02。金额以元为单位，最多两位小数，不加单位或公式。事件、关系和备注按需填写。</p></li>
+          <li><h3>想在手机上查？先免费核对</h3><p>把文件存到 iPhone 的「文件」，在礼往来「我的 → 导入 Excel」选择表格，核对笔数、金额和重复项。确认批量写入才需 Pro。</p></li>
+        </ol>
+      </section>
+      <section class="split">
+        <div>
+          <h2>把礼簿带在身边</h2>
+          <p class="fine">适用于 iOS / iPadOS 17.6 或更新版本。</p>
+          <div class="actions"><a class="cta" href="https://apps.apple.com/cn/app/id6790432275">查看礼往来 App</a></div>
+        </div>
+        <div>
+          <details open><summary>哪些功能免费？</summary><p>记账、按人查询、回礼提醒、隐私锁、完整备份和恢复都免费。Pro 一次买断，无订阅，包含 Excel 批量导入和导出、重复记录合并、婚礼现场礼台等。价格以 App Store 为准。</p></details>
+          <details><summary>婚礼现场怎么分渠道对账？</summary><p>在 Pro 礼台登记礼金时选现金、微信、支付宝或转账，散场时按渠道核对。可以在 Pro 页的「礼台」示例里免费试一遍，不会写入真实礼簿。</p></details>
+          <details><summary>礼簿会自动同步到家人的手机吗？</summary><p>不会。礼簿只保存在当前设备。换机前请导出完整备份，建议设置密码并把备份保存在设备之外。Excel 不等于完整备份。</p></details>
+        </div>
+      </section>
+    </main>
+    <footer><span>© 2026 礼往来</span><a href="support.html">支持与帮助</a><a href="privacy-policy.html">隐私政策</a></footer>
+  </div>
+  <script>
+    const examples = [
+      [["2026.10.02","婚礼","送礼",800],["2025.05.18","乔迁","收礼",600]],
+      [["2026.09.16","满月","收礼",500],["2025.08.20","升学","送礼",600]],
+      [["2026.02.18","节礼","送礼",200],["2025.10.01","婚礼","收礼",800]]
+    ];
+    const people = document.querySelectorAll(".choices button");
+    people.forEach((button, index) => button.addEventListener("click", () => {
+      people.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+      const records = examples[index];
+      document.querySelectorAll("tbody tr").forEach((row, i) => {
+        records[i].forEach((value, j) => { row.cells[j].textContent = (j === 3 ? "¥" : "") + value; });
+      });
+      const sent = records.find(r => r[2] === "送礼");
+      document.querySelector(".summary").textContent = "上次给" + button.textContent + "随了 ¥" + sent[3];
+    }));
+  </script>
+</body>
+</html>
