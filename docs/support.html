@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>礼往来 - 支持与帮助</title>
     <meta name="apple-itunes-app" content="app-id=6790432275">
-    <meta name="description" content="礼往来使用帮助：免费随礼 Excel 模板、导入预览、回礼提醒、婚礼礼台、备份换机和恢复 Pro 购买。">
+    <meta name="description" content="礼往来 2.0 使用帮助：拍照记手写礼簿、改错字和钱数、分享汇总、导出 Excel、备份换机和恢复 Pro 购买。">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -30,7 +30,7 @@
         }
         .subtitle {
             color: #b08430;
-            font-size: 15px;
+            font-size: 16px;
             margin-bottom: 24px;
         }
         h2 {
@@ -40,11 +40,11 @@
             margin-bottom: 10px;
         }
         p, li {
-            font-size: 15px;
+            font-size: 16px;
             color: #4a423a;
             margin-bottom: 8px;
         }
-        ul {
+        ul, ol {
             padding-left: 20px;
             margin-bottom: 12px;
         }
@@ -77,6 +77,12 @@
         a:hover {
             text-decoration: underline;
         }
+        @media (max-width: 480px) {
+            body { padding: 8px; }
+            .container { padding: 22px 14px; }
+            .faq-item { padding: 14px; }
+            h1 { font-size: 24px; }
+        }
     </style>
 </head>
 <body>
@@ -84,11 +90,42 @@
     <h1>礼往来 支持与帮助</h1>
     <p class="subtitle"><a href="https://apps.apple.com/cn/app/id6790432275">在 App Store 下载</a>　·　<a href="index.html#template">免费 Excel 模板与填写说明</a></p>
 
-    <h2>常见问题</h2>
+    <p><a href="#handwriting">拍照记账</a>　<a href="#share">导出和分享</a>　<a href="#backup">换手机</a>　<a href="#pro">恢复购买</a></p>
+
+    <h2 id="handwriting">手写礼簿怎么记？（2.0 版）</h2>
+
+    <div class="faq-item">
+        <p class="question">拿出纸质礼簿，一页一页来。拍照、核对和记账都免费。</p>
+        <ol>
+            <li>在首页点「一场事」，新建或打开一场婚礼、生日宴、百日宴或升学宴，再点「识别手写礼簿」。</li>
+            <li>点「拍一页」或「从相册选择」。适合上面写名字、下面写礼金的竖排礼簿。拍全四边和中间的印刷字。找到表格和栏数后，会直接打开「核对礼金」。</li>
+            <li>一次看一笔。看不清就点「放大看」。名字或钱数有误，点一下就能改。没错就点「对了，下一笔」。空栏或不想记的，点「这笔不记」。</li>
+            <li>最后点「对了，看合计」。对着原件再看看有没有漏记、记重，特别留意「百」和「千」。点「记到账上」再确认，才会把这一页记成收礼。记完可接着拍下一页。</li>
+        </ol>
+    </div>
+
+    <div class="faq-item">
+        <p class="question">看不到入口，或照片没框准，怎么办？</p>
+        <p class="answer">先确认已升级到 2.0，且打开的是「一场事」里的场次。隐藏金额时，识别入口也会隐藏。方便查看金额时，在「我的」→「隐私安全」关掉隐私展示模式。</p>
+        <p class="answer">没找到完整表格时，按画面提示调栏数和边线。金框对名字，绿框对礼金，调好后点「识别本页」。已经在核对了？点「更多」→「重新选范围」→「微调」。重新选范围会放弃这页还没保存的修改。</p>
+    </div>
+
+    <div class="faq-item">
+        <p class="question">怎么回头看、改错字，或换个顺序看？</p>
+        <p class="answer">点「看全部」，再点要改的那一笔。默认先看难认的字，想从头看就点「更多」→「照着照片看」。在「更多」里也能选收款方式，或填纸上的总数。总数可不填；填了就要和这一页加起来的钱数相符。</p>
+    </div>
+
+    <div class="faq-item">
+        <p class="question">下一页换人写了怎么办？</p>
+        <p class="answer">确认一个字后，遇到写得像的字，礼往来会提醒你再看一眼，不会替你改账。换人时，在「更多」里选「整页换人写」，也可以从某一栏开始分开记。</p>
+        <p class="answer">想下次打开这场礼簿时接着用，可在选照片时开启「在本机记住本场笔迹」。不想保留了就点「清空本场笔迹记忆」。已记的礼金仍会保留。</p>
+    </div>
+
+    <h2>隐私与礼台</h2>
 
     <div class="faq-item">
         <p class="question">我的数据保存在哪里？</p>
-        <p class="answer">所有数据仅保存在你的设备本地，不会上传到云端。建议定期使用「导出完整备份」保存可恢复的 JSON 备份；Excel 适合查看和整理，不用于恢复。</p>
+        <p class="answer">礼簿保存在这台设备里，礼往来不会自动同步到另一台设备。照片在本机识别，不存进礼簿。请定期在「我的」→「备份与恢复」创建完整备份，另存到电脑或云盘。Excel 适合查看和整理，不是完整备份。</p>
     </div>
 
     <div class="faq-item">
@@ -103,12 +140,19 @@
 
     <div class="faq-item">
         <p class="question">如何使用 iPad 婚礼现场工作台？</p>
-        <p class="answer">先创建或选择一场婚礼，再进入现场工作台并将 iPad 横放。登记姓名、礼金和收款渠道后，可继续下一笔，也可请宾客用手指或 Apple Pencil 签名。签名页可选填桌号、到场人数和文字祝福。礼金与签到信息保存在本机，按渠道显示本场合计；最近登记默认隐藏。</p>
+        <p class="answer">先创建或选择一场婚礼，再进入现场工作台并将 iPad 横放。登记姓名、礼金和收款渠道后，可继续下一笔，也可请宾客用手指或 Apple Pencil 签名。签名页可选填桌号、到场人数和文字祝福。礼金与签到信息保存在本机，按渠道显示本场合计。正式礼台需 Pro，演练免费。</p>
     </div>
 
     <div class="faq-item">
         <p class="question">宾客签名和留言会保存在哪里？</p>
         <p class="answer">签名、留言和签到信息仅保存在当前设备的礼往来数据库中，并会纳入“完整备份”。签名采用可缩放笔迹保存，导出普通 Excel 时不包含签名图形。</p>
+    </div>
+
+    <h2 id="share">导出和分享</h2>
+
+    <div class="faq-item">
+        <p class="question">升到 2.0 后，怎么查看每种收款方式收了多少？</p>
+        <p class="answer">在「一场事」打开这场礼簿，看「按支付渠道汇总」。2.0 已移除 1.15 的散席对账和交接单。之前手填的实收金额在退出旧版对账页时就已清除，和记进礼簿的每笔收礼是分开的。</p>
     </div>
 
     <div class="faq-item">
@@ -117,8 +161,9 @@
     </div>
 
     <div class="faq-item">
-        <p class="question">婚礼如何核实收款并导出本场明细？</p>
-        <p class="answer">在「一场事」的场次详情打开「散席智能对账」，也可从正式礼台渠道汇总通过主人验证进入。逐项填入现金实点和各渠道实收，确实为零请填 0。合计相同也可能有渠道错记；查看同额记录仅用于排查，核对不会自动改账。「交接汇总」不含姓名和签名；要明细可在场次页选择「仅导出本场 Excel 明细」。正式对账及导出需 Pro，可先用婚礼礼台演示免费试查差额。</p>
+        <p class="question">如何分享本场汇总或导出明细？</p>
+        <p class="answer">在「一场事」打开已有收礼的场次。只发汇总就点「查看本场结账单」。图片默认只显示笔数，不列姓名，免费分享。含金额的图片和 PDF 需 Pro。</p>
+        <p class="answer">想发每个人的明细，点「仅导出本场 Excel 明细」（需 Pro）。表格保留姓名，文件名默认带场次名称。发之前请检查内容和接收人。</p>
     </div>
 
     <div class="faq-item">
@@ -126,19 +171,29 @@
         <p class="answer">进入「我的」→「数据与备份」→「导入 Excel」，选择 .xlsx 文件。检查文件、查看预览免费，确认批量导入时需要 Pro。有效记录会新增到礼簿，能匹配已有场次的记录会恢复场次归属；重复项会自动跳过，不会覆盖现有数据。也可以先<a href="gift-ledger.xlsx" download="礼往来-Excel导入模板.xlsx">下载空白模板</a>。</p>
     </div>
 
+    <h2 id="pro">购买与恢复 Pro</h2>
+
     <div class="faq-item">
         <p class="question">购买 Pro 前可以先试用礼台吗？</p>
-        <p class="answer">可以。在「我的」打开礼往来 Pro，找到「功能示意」→「礼台」→「用示例试一下」，体验登记礼金、手写签名和分渠道对账。演示数据不会写入你的礼簿。</p>
+        <p class="answer">可以。在「我的」打开礼往来 Pro，找到「功能示意」→「礼台」→「用示例试一下」，体验登记礼金、选择收款渠道和手写签名。演示数据不会写入你的礼簿。</p>
     </div>
 
     <div class="faq-item">
         <p class="question">换手机后要重新购买 Pro 吗？</p>
-        <p class="answer">Pro 为一次买断。请使用购买时的 Apple 账户登录 App Store，在「我的」打开礼往来 Pro，点击「恢复购买」。这只恢复 Pro 权益；旧礼簿需要另外从完整备份恢复。</p>
+        <p class="answer">不用再买。Pro 是一次买断。若还没显示已解锁，请用原来付款的 Apple 账户登录 App Store，在「我的」→「升级礼往来 Pro」点「恢复购买」。恢复购买只找回 Pro 权益；换手机时还要另外用<a href="#backup">完整备份找回旧礼簿</a>。</p>
     </div>
 
     <div class="faq-item">
         <p class="question">如何合并重复记录？</p>
-        <p class="answer">进入「我的」→「数据与备份」→「去重合并」。App 只会列出姓名、收送类型、金额、事件和日期均一致的明确重复项，确认后保留信息更完整的一笔。</p>
+        <p class="answer">Pro 用户进入「我的」→「数据与备份」→「去重合并」。逐组查看疑似重复的记录，确认是同一笔再合并。</p>
+    </div>
+
+    <h2 id="backup">备份、换手机与日常使用</h2>
+
+    <div class="faq-item">
+        <p class="question">升级或换手机前，要怎么备份？</p>
+        <p class="answer">在旧手机上点「我的」→「备份与恢复」→「创建备份并选择保存位置」，建议用密码加密。把文件存到电脑或云盘，再去那里看看文件在不在。原机升级直接更新 App，别先删掉。</p>
+        <p class="answer">换手机时，在新设备上点「备份与恢复」→「选择备份文件」。先核对笔数、金额、日期、场次和签到。<strong>恢复会替换全部礼簿，不会把两台手机的账合在一起。</strong>本机保留最近五份操作前的快照，可用于回退。笔迹记忆不随完整备份转移。</p>
     </div>
 
     <div class="faq-item">
@@ -147,11 +202,8 @@
     </div>
 
     <div class="faq-item">
-        <p class="question">如何备份和恢复全部数据？</p>
-        <p class="answer">进入「我的」→「备份与恢复」，可选择密码加密后生成完整备份，并通过系统分享面板保存到可信位置。生成文件不等于已经保存到设备外，请在“文件”等目标位置确认文件存在。恢复时先核对当前与备份的笔数、金额、日期范围、场次和签到数，再确认替换。恢复开始前会保留当前礼簿的本机快照，最近五份快照可用于回退；本机快照不应代替设备外备份。</p>
-
         <p class="question">忘记加密备份的密码怎么办？</p>
-        <p class="answer">密码只由你保管，礼往来不会保存密码。请把密码与备份文件分开保存；恢复加密备份时需要输入原密码。</p>
+        <p class="answer">礼往来不保存密码。恢复加密备份要用原密码。若旧设备上还留有完整礼簿，可以用新密码重新做一份备份。请把密码与文件分开保管。</p>
     </div>
 
     <div class="faq-item">
@@ -161,11 +213,11 @@
 
     <div class="faq-item">
         <p class="question">如何删除数据？</p>
-        <p class="answer">在礼簿中左滑单条记录可删除，或在记录详情页操作。卸载 App 将删除所有本地数据。</p>
+        <p class="answer">单笔礼金可在记录详情页删除。只删除「一场事」会解除礼金与场次的关联，并删除相关签到和签名，已记的礼金仍在礼簿里。已经保存到设备外的备份和分享文件请另行管理。</p>
     </div>
 
     <h2>联系我们</h2>
-    <p>如果你在使用过程中遇到任何问题，或有功能建议，可以通过以下方式联系我们：</p>
+    <p>遇到问题，请告诉我们设备型号、App 版本和操作步骤。公开留言时请勿附上真实礼簿照片、姓名、联系方式、付款凭证或备份文件。</p>
     <ul>
         <li><a href="https://github.com/w4hongyan/LiWangLai/issues">提交问题或功能建议</a></li>
         <li>通过 App Store 的评论区留言</li>
@@ -177,7 +229,7 @@
     </ul>
 
     <div class="footer">
-        <p>© 2026 礼往来 · 保留所有权利</p>
+        <p>© 2027 礼往来 · 保留所有权利</p>
     </div>
 </div>
 </body>
